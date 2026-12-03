@@ -1,0 +1,55 @@
+{
+  "parent": "mos:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:prismarine_bricks",
+      "id": "minecraft:prismarine_bricks"
+    },
+    "title": {
+      "translate": "advancements.mos.ocean_temple.title",
+      "fallback": "Holy mackerel"
+    },
+    "description": {
+      "translate": "advancements.mos.ocean_temple.description",
+      "fallback": "Discover an Ocean Temple"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ocean_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ocean_temple",
+            "structures": [
+              "mos:ocean_temple"
+            ]
+          }
+        }
+      }
+    },
+    "small_ocean_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:small_ocean_temple",
+            "structures": [
+              "mos:small_ocean_temple"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ocean_temple",
+      "small_ocean_temple"
+    ]
+  ]
+}

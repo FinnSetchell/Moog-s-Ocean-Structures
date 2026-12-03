@@ -1,0 +1,405 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:nautilus_shell",
+      "id": "minecraft:nautilus_shell"
+    },
+    "title": {
+      "translate": "advancements.mos.root.title",
+      "fallback": "Water you waiting for"
+    },
+    "description": {
+      "translate": "advancements.mos.root.description",
+      "fallback": "Discover one of Moog's Ocean Structures"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "atlantis_tribune": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:atlantis_tribune",
+            "structures": [
+              "mos:atlantis_tribune"
+            ]
+          }
+        }
+      }
+    },
+    "buried_treasure": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:buried_treasure",
+            "structures": [
+              "mos:buried_treasure"
+            ]
+          }
+        }
+      }
+    },
+    "conduit_arch": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:conduit_arch",
+            "structures": [
+              "mos:conduit_arch"
+            ]
+          }
+        }
+      }
+    },
+    "dragon_skeleton": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:dragon_skeleton",
+            "structures": [
+              "mos:dragon_skeleton"
+            ]
+          }
+        }
+      }
+    },
+    "hauling_ship_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:hauling_ship_1",
+            "structures": [
+              "mos:hauling_ship_1"
+            ]
+          }
+        }
+      }
+    },
+    "long_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:long_ship",
+            "structures": [
+              "mos:long_ship"
+            ]
+          }
+        }
+      }
+    },
+    "magma_block_ravine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:magma_block_ravine",
+            "structures": [
+              "mos:magma_block_ravine"
+            ]
+          }
+        }
+      }
+    },
+    "nether_portal_archway": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:nether_portal_archway",
+            "structures": [
+              "mos:nether_portal_archway"
+            ]
+          }
+        }
+      }
+    },
+    "ocean_decor": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ocean_decor",
+            "structures": [
+              "mos:ocean_decor"
+            ]
+          }
+        }
+      }
+    },
+    "ocean_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ocean_temple",
+            "structures": [
+              "mos:ocean_temple"
+            ]
+          }
+        }
+      }
+    },
+    "prismarine_dog_statue": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:prismarine_dog_statue",
+            "structures": [
+              "mos:prismarine_dog_statue"
+            ]
+          }
+        }
+      }
+    },
+    "rare_travel_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:rare_travel_ship",
+            "structures": [
+              "mos:rare_travel_ship"
+            ]
+          }
+        }
+      }
+    },
+    "ruined_archway": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ruined_archway",
+            "structures": [
+              "mos:ruined_archway"
+            ]
+          }
+        }
+      }
+    },
+    "ruined_castle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ruined_castle",
+            "structures": [
+              "mos:ruined_castle"
+            ]
+          }
+        }
+      }
+    },
+    "ruined_church": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ruined_church",
+            "structures": [
+              "mos:ruined_church"
+            ]
+          }
+        }
+      }
+    },
+    "ruined_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ruined_house",
+            "structures": [
+              "mos:ruined_house"
+            ]
+          }
+        }
+      }
+    },
+    "ruins_atlantis": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ruins_atlantis",
+            "structures": [
+              "mos:ruins_atlantis"
+            ]
+          }
+        }
+      }
+    },
+    "sea_dragon_skeleton": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:sea_dragon_skeleton",
+            "structures": [
+              "mos:sea_dragon_skeleton"
+            ]
+          }
+        }
+      }
+    },
+    "ship_small": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ship_small",
+            "structures": [
+              "mos:ship_small"
+            ]
+          }
+        }
+      }
+    },
+    "ship_wreck_dark_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ship_wreck_dark_oak",
+            "structures": [
+              "mos:ship_wreck_dark_oak"
+            ]
+          }
+        }
+      }
+    },
+    "ship_wreck_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ship_wreck_oak",
+            "structures": [
+              "mos:ship_wreck_oak"
+            ]
+          }
+        }
+      }
+    },
+    "ship_wreck_spruce": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:ship_wreck_spruce",
+            "structures": [
+              "mos:ship_wreck_spruce"
+            ]
+          }
+        }
+      }
+    },
+    "small_ocean_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:small_ocean_temple",
+            "structures": [
+              "mos:small_ocean_temple"
+            ]
+          }
+        }
+      }
+    },
+    "sunken_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:sunken_ship",
+            "structures": [
+              "mos:sunken_ship"
+            ]
+          }
+        }
+      }
+    },
+    "underwater_garden": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:underwater_garden",
+            "structures": [
+              "mos:underwater_garden"
+            ]
+          }
+        }
+      }
+    },
+    "underwater_shrine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:underwater_shrine",
+            "structures": [
+              "mos:underwater_shrine"
+            ]
+          }
+        }
+      }
+    },
+    "wanderer_raft": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mos:wanderer_raft",
+            "structures": [
+              "mos:wanderer_raft"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "atlantis_tribune",
+      "buried_treasure",
+      "conduit_arch",
+      "dragon_skeleton",
+      "hauling_ship_1",
+      "long_ship",
+      "magma_block_ravine",
+      "nether_portal_archway",
+      "ocean_decor",
+      "ocean_temple",
+      "prismarine_dog_statue",
+      "rare_travel_ship",
+      "ruined_archway",
+      "ruined_castle",
+      "ruined_church",
+      "ruined_house",
+      "ruins_atlantis",
+      "sea_dragon_skeleton",
+      "ship_small",
+      "ship_wreck_dark_oak",
+      "ship_wreck_oak",
+      "ship_wreck_spruce",
+      "small_ocean_temple",
+      "sunken_ship",
+      "underwater_garden",
+      "underwater_shrine",
+      "wanderer_raft"
+    ]
+  ]
+}
