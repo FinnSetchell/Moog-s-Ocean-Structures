@@ -17,5 +17,19 @@
   "filled_map.mos.pearl_diver_s_map": "Pearl Diver's Map",
   "filled_map.mos.map_of_the_stone_hound": "Map of the Stone Hound",
   "filled_map.mos.merchant_s_manifest": "Merchant's Manifest",
-  "filled_map.mos.sea_floor_treasure_map": "Sea Floor Treasure Map"
+  "filled_map.mos.sea_floor_treasure_map": "Sea Floor Treasure Map",
+  "advancements.mos.root.title": "Water you waiting for",
+  "advancements.mos.root.description": "Discover one of Moog's Ocean Structures",
+  "advancements.mos.wrecks.title": "Wreck-reational diving",
+  "advancements.mos.wrecks.description": "Find a shipwreck, a galleon or a longship",
+  "advancements.mos.travel_ship.title": "Captain's log",
+  "advancements.mos.travel_ship.description": "Find the Rare Travel Ship, captain and all",
+  "advancements.mos.atlantis.title": "Lost and found",
+  "advancements.mos.atlantis.description": "Find the ruins of Atlantis on the deep ocean floor",
+  "advancements.mos.ocean_temple.title": "Holy mackerel",
+  "advancements.mos.ocean_temple.description": "Discover an Ocean Temple",
+  "advancements.mos.skeletons.title": "No bones about it",
+  "advancements.mos.skeletons.description": "Find a dragon skeleton on the sea floor",
+  "advancements.mos.all_seas.title": "Twenty thousand leagues",
+  "advancements.mos.all_seas.description": "Find a wreck, the Rare Travel Ship, Atlantis, an Ocean Temple, a dragon skeleton and the Stone Hound"
 }
