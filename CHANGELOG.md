@@ -3,6 +3,7 @@
 ### Added
 - Chests can hold maps that lead to Atlantis, the Atlantis Tribune, the Sea Temple, the sea dragon and dragon skeletons, the sea-floor treasure, the Sunken Galleon, the Underwater Shrine, the Conduit Arch, the Stone Hound and the rare travel ship
 - The ocean temple, moved over from Moog's Temples Reimagined
+- Added a Moog's Ocean Structures advancement tab for finding shipwrecks, the Rare Travel Ship, Atlantis, ocean temples, dragon skeletons and the Stone Hound, with a challenge for finding them all
 
 ### Fixed
 - Sea-floor structures no longer stick out of shallow water
@@ -16,7 +17,7 @@
 
 ### Changed
 - Half the treasure maps in shipwrecks, sunken cabins and travel ship quarters now lead to treasure on the sea floor instead of a beach
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 
 ## [1.1.1] - 2026-09-17
 
