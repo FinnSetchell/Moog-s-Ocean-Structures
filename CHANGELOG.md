@@ -1,4 +1,4 @@
-## [1.1.2]
+## [1.2.0]
 
 ### Added
 - Chests can hold maps that lead to Atlantis, the Atlantis Tribune, the Sea Temple, the sea dragon and dragon skeletons, the sea-floor treasure, the Sunken Galleon, the Underwater Shrine, the Conduit Arch, the Stone Hound and the rare travel ship
